@@ -20,7 +20,9 @@
   <link rel="canonical" href="https://artemisraw.github.io/Portfolio/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="demos.css">
   <script src="script.js" defer></script>
+  <script src="demos.js" defer></script>
   <title>Peter Ogechi — Software Engineer</title>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Peter Momanyi Ogechi","alternateName":"Artemis","jobTitle":"Junior Software Engineer","email":"mailto:pogechi031@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Strathmore University"},"worksFor":{"@type":"Organization","name":"Stack Africa"},"sameAs":["https://github.com/Artemisraw","https://www.linkedin.com/in/peter-ogechi"],"knowsAbout":["React.js","Python","Django","Laravel","REST APIs","Kotlin","Dialogflow CX","AWS EC2"]}
@@ -45,7 +47,7 @@
           <p class="eyebrow"><span>Nairobi, Kenya</span><span>Software engineering</span></p>
           <h1 id="hero-title">I build practical systems that move from brief to production.</h1>
           <p class="hero-intro">React front ends, Python and Laravel back ends, REST APIs, payment integrations, Android applications, cloud deployment, and AI-assisted customer experiences.</p>
-          <div class="button-row"><a class="button primary" href="#work">View selected work</a><a class="button secondary" href="mailto:pogechi031@gmail.com">Email Peter</a></div>
+          <div class="button-row"><a class="button primary" href="#work">View selected work</a><a class="button secondary" href="mailto:pogechi031@gmail.com">Email Me</a></div>
           <ul class="proof"><li>Client delivery</li><li>UAT and training</li><li>Production support</li></ul>
         </div>
         <div class="system-map reveal" aria-label="Current engineering stack overview">
@@ -62,14 +64,18 @@
         <header class="section-heading reveal"><p class="label">Selected work</p><h2 id="work-title">Systems built around real delivery.</h2><p>Four projects spanning client platforms, AI, fraud detection, and cross-platform media applications. Client organizations are intentionally anonymized here.</p></header>
         <div class="project-grid">
           <article class="project-card reveal">
-            <div class="card-head"><p class="label">Client system</p><p class="status">Shipped</p></div><div class="visual assets" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+            <div class="card-head"><p class="label">01 / Client system</p><p class="status">Shipped</p></div>
+            <div class="interface-preview" aria-hidden="true"><div class="preview-bar"><span>FIELDNOTES / ASSETS</span><span>Sample workspace</span></div><div class="preview-counts"><span><b>08</b>Total assets</span><span><b>04</b>Available</span><span><b>03</b>Assigned</span></div><div class="preview-row"><span>AST-001 · Studio laptop</span><span class="badge">Available</span></div><div class="preview-row"><span>AST-002 · Design monitor</span><span class="badge assigned">Assigned</span></div></div>
             <h3>Asset management platform</h3><p>Built and customized a Laravel and SQL platform with M-Pesa Daraja integration, department-level scoping, maintenance scheduling, disposal approvals, and UAT support.</p><p>Deployed to AWS EC2 with Ubuntu, NGINX, and Ansible, including diagnosis of a production 503 caused by a missing security-group rule.</p>
             <ul class="tags" aria-label="Technologies used"><li>Laravel</li><li>SQL</li><li>M-Pesa</li><li>AWS</li></ul>
+            <div class="demo-launch"><button hidden class="button primary" data-demo="assets-demo" type="button">Try demo ↗</button><p>Explore a new browser demo with fictional assets. Separate from the client platform.</p></div>
           </article>
           <article class="project-card reveal">
-            <div class="card-head"><p class="label">AI delivery</p><p class="status">Launched</p></div><div class="visual ai" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="card-head"><p class="label">02 / AI delivery</p><p class="status">Launched</p></div>
+            <div class="interface-preview chat-preview" aria-hidden="true"><div class="preview-bar"><span>ASK ABOUT PETER</span><span>Guided assistant</span></div><p class="preview-question">What does Peter build?</p><p class="preview-answer">Web, mobile, APIs, and cloud systems.<br>Where would you like to start?</p><div class="preview-topics"><span>Experience</span><span>Selected work</span><span>Skills</span></div></div>
             <h3>Customer service AI assistant</h3><p>Designed, built, and launched a Dialogflow CX assistant for a regulated financial-services environment, giving customers self-service access to company information.</p><p>The work paired conversational design and deployment with ICT support under institutional compliance standards.</p>
             <ul class="tags" aria-label="Technologies used"><li>Dialogflow CX</li><li>AI</li><li>ICT support</li></ul>
+            <div class="demo-launch"><button hidden class="button primary" data-demo="assistant-demo" type="button">Try demo ↗</button><p>Ask about Peter in a new guided demo. Separate from the client’s AI assistant.</p></div>
           </article>
           <article class="project-card reveal">
             <div class="card-head"><p class="label">Security research</p><p class="status developing">In development</p></div><div class="visual fraud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -85,6 +91,7 @@
       </div>
     </section>
 
+    <noscript><p class="container demo-note">Interactive demos require JavaScript. Project descriptions and interface previews remain available above.</p></noscript>
     <section class="section" id="experience" aria-labelledby="experience-title"><div class="container">
       <header class="section-heading reveal"><p class="label">Experience</p><h2 id="experience-title">Client delivery, AI, and hands-on support.</h2></header>
       <ol class="timeline">
@@ -114,6 +121,24 @@
       <div class="contact-links reveal"><a href="mailto:pogechi031@gmail.com"><span>Email</span><strong>pogechi031@gmail.com</strong></a><a href="https://github.com/Artemisraw" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/Artemisraw</strong></a><a href="https://www.linkedin.com/in/peter-ogechi" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/peter-ogechi</strong></a></div>
     </div></section>
   </main>
+  <dialog id="assistant-demo" class="demo-dialog assistant-dialog" aria-labelledby="assistant-title" aria-describedby="assistant-description">
+    <header class="demo-header"><div><p class="label">Interactive portfolio demo</p><h2 id="assistant-title">Ask about Peter.</h2></div><button class="quiet-button" data-close type="button" autofocus aria-label="Close portfolio assistant">Close ×</button></header>
+    <div class="demo-body"><p id="assistant-description" class="demo-note">Guided portfolio assistant · predefined answers. Explore approved portfolio facts; this demo does not use live AI or Dialogflow.</p>
+      <div id="chat-log" class="chat-log" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions"></div>
+      <div id="chat-topics" class="topic-buttons" aria-label="Suggested questions"></div>
+      <form id="chat-form"><label for="chat-input">Your question</label><div class="chat-compose"><input id="chat-input" name="question" maxlength="400" placeholder="Ask about skills, projects, or experience" autocomplete="off" required><button class="button primary" type="submit">Send</button></div></form>
+      <div class="demo-footer"><span>Conversation stays in this tab. Refreshing clears it.</span><button id="chat-reset" class="quiet-button" type="button">Reset chat</button></div>
+    </div>
+  </dialog>
+  <dialog id="assets-demo" class="demo-dialog" aria-labelledby="assets-title" aria-describedby="assets-description">
+    <header class="demo-header"><div><p class="label">Fieldnotes / Sample workspace</p><h2 id="assets-title">Equipment, accounted for.</h2></div><button class="quiet-button" data-close type="button" autofocus aria-label="Close asset management demo">Close ×</button></header>
+    <div class="demo-body"><p id="assets-description" class="demo-note">A new portfolio demonstration, separate from the client platform. All assets and staff are fictional. Changes stay in this tab; refreshing resets them.</p>
+      <div id="asset-counts" class="asset-counts" aria-label="Asset totals"></div>
+      <div class="asset-toolbar"><label for="asset-search">Search assets<input id="asset-search" type="search" placeholder="Name or asset ID"></label><label for="asset-filter">Status<select id="asset-filter"><option value="all">All statuses</option><option>Available</option><option>Assigned</option><option>Maintenance</option></select></label><button id="asset-reset" class="quiet-button" type="button">Reset demo</button></div>
+      <p id="asset-feedback" class="demo-note" role="status" aria-live="polite"></p>
+      <div id="asset-list" class="asset-list"></div>
+    </div>
+  </dialog>
   <footer class="site-footer"><div class="container footer-inner"><p>© <span data-current-year>2026</span> Peter Ogechi · Nairobi, Kenya</p><p class="label">Software engineering / Artemis</p></div></footer>
 </body>
 </html>
